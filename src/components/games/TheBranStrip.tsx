@@ -126,6 +126,7 @@ export default function TheBranStrip() {
       <GameShell
         gameId={GAME.id}
         gameTitle={GAME.title}
+        commodity={activeMode.commodity}
         sku={GAME.sku}
         categoryLabel={activeMode.categoryLabel}
         winDetail={activeMode.winDetail}
@@ -133,8 +134,8 @@ export default function TheBranStrip() {
         baseSpawnIntervalMs={700}
         instructions={
           mode === "organic"
-            ? "Flour clumps fall through the sieve. Tap out fine white maida AND reddish cross-batch contamination before they cross the pack line. Leave the textured whole-wheat clumps alone."
-            : "Flour clumps fall through the sieve. Tap out the fine white maida/chalk-cut flour before it crosses the pack line. Leave the textured whole-wheat clumps alone."
+            ? "Tap out the maida and reddish contamination clumps before the pack line."
+            : "Tap out the fine white maida/chalk-cut clumps before the pack line."
         }
       >
         <BranStripPlay mode={mode} />

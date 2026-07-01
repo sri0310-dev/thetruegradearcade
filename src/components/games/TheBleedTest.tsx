@@ -113,12 +113,13 @@ export default function TheBleedTest() {
     <GameShell
       gameId={GAME.id}
       gameTitle={GAME.title}
+      commodity={GAME.commodity}
       sku={GAME.sku}
       categoryLabel={GAME.categoryLabel}
       winDetail={GAME.winDetail}
       loseDetail={GAME.loseDetail}
       baseSpawnIntervalMs={1600}
-      instructions="Dal samples soak in glasses of water in parallel. Genuine unpolished dal stays clear. Kesari dal blend and artificial yellow dye bleed colour into the water within seconds. Call each glass No Bleed or Bleed before its timer runs out."
+      instructions="Call each glass No Bleed or Bleed before its timer runs out."
     >
       <BleedTestPlay />
     </GameShell>

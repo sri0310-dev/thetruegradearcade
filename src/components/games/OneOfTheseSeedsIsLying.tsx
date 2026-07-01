@@ -81,12 +81,13 @@ export default function OneOfTheseSeedsIsLying() {
     <GameShell
       gameId={GAME.id}
       gameTitle={GAME.title}
+      commodity={GAME.commodity}
       sku={GAME.sku}
       categoryLabel={GAME.categoryLabel}
       winDetail={GAME.winDetail}
       loseDetail={GAME.loseDetail}
       baseSpawnIntervalMs={700}
-      instructions="Peppercorns stream down three lanes. Tap the flatter, slightly wrinkled papaya seeds before they cross the bulk line. Leave the true round peppercorns alone."
+      instructions="Tap the flatter, wrinkled papaya seeds before they cross the line."
     >
       <OneOfTheseSeedsIsLyingPlay />
     </GameShell>

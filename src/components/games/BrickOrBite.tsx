@@ -209,11 +209,12 @@ export default function BrickOrBite() {
     <GameShell
       gameId={GAME.id}
       gameTitle={GAME.title}
+      commodity={GAME.commodity}
       sku={GAME.sku}
       categoryLabel={GAME.categoryLabel}
       winDetail={GAME.winDetail}
       loseDetail={GAME.loseDetail}
-      instructions="Swab the pile before the streak gives it away. You have 3 swabs — they refill over time. The whole pile refreshes on a timer: any brick dust you didn't catch in time still counts against you."
+      instructions="Swab the pile before the streak gives it away. 3 swabs, refilling over time."
     >
       <BrickOrBitePlay />
     </GameShell>

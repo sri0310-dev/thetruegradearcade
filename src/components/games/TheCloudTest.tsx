@@ -103,12 +103,13 @@ export default function TheCloudTest() {
     <GameShell
       gameId={GAME.id}
       gameTitle={GAME.title}
+      commodity={GAME.commodity}
       sku={GAME.sku}
       categoryLabel={GAME.categoryLabel}
       winDetail={GAME.winDetail}
       loseDetail={GAME.loseDetail}
       baseSpawnIntervalMs={1600}
-      instructions="Oil samples chill in parallel. Pure cold-pressed stays clear. Oil cut with refined oil clouds up. Call each glass Clear or Cloudy before its timer runs out."
+      instructions="Call each glass Clear or Cloudy before its timer runs out."
     >
       <CloudTestPlay />
     </GameShell>

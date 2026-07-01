@@ -19,8 +19,10 @@ export default function ArcadeCabinet({ game }: { game: GameCatalogEntry }) {
           <span>Wave {game.wave}</span>
           {!game.available && <span className="rounded bg-neutral-800 px-2 py-0.5">Coming Soon</span>}
         </div>
-        <h3 className="text-lg font-bold text-neutral-100">{game.title}</h3>
-        <p className="mt-1 text-xs text-neutral-500">{game.sku}</p>
+        <h3 className="text-xl font-bold uppercase tracking-tight text-neutral-100">
+          {game.commodity}
+        </h3>
+        <p className="italic text-sm text-neutral-400">{game.title}</p>
         <p className="mt-2 text-sm text-neutral-400">{game.tagline}</p>
       </div>
       {game.available && (

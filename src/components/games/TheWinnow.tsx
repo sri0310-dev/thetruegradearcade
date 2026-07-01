@@ -155,11 +155,12 @@ export default function TheWinnow() {
     <GameShell
       gameId={GAME.id}
       gameTitle={GAME.title}
+      commodity={GAME.commodity}
       sku={GAME.sku}
       categoryLabel={GAME.categoryLabel}
       winDetail={GAME.winDetail}
       loseDetail={GAME.loseDetail}
-      instructions="Drag the tilt slider to blow chaff and husk off the tray. Too gentle and husk stays. Too aggressive and you blow away good seed with it."
+      instructions="Drag the tilt slider to blow off husk without losing good seed."
     >
       <WinnowPlay />
     </GameShell>

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useGameEngine, BASE_LIVES, LEVEL_CAP } from "@/lib/gameEngine";
 
-export default function HUD({ title }: { title: string }) {
+export default function HUD({ commodity, gameTitle }: { commodity: string; gameTitle: string }) {
   const engine = useGameEngine();
   const [flash, setFlash] = useState(false);
   const [seenShakeToken, setSeenShakeToken] = useState(engine.shakeToken);
@@ -27,7 +27,10 @@ export default function HUD({ title }: { title: string }) {
       style={flash ? { boxShadow: "inset 0 0 0 3px rgba(220,38,38,0.9)" } : undefined}
     >
       <div className="mx-auto flex max-w-3xl flex-wrap items-center justify-between gap-3 text-sm">
-        <span className="font-semibold tracking-tight">{title}</span>
+        <span className="leading-tight">
+          <span className="block font-bold uppercase tracking-tight">{commodity}</span>
+          <span className="block text-xs italic text-neutral-400">{gameTitle}</span>
+        </span>
         <div className="flex items-center gap-4">
           <span className="font-mono tabular-nums">
             Score <b>{engine.score}</b> / 400

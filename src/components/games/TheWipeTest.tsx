@@ -83,12 +83,13 @@ export default function TheWipeTest() {
     <GameShell
       gameId={GAME.id}
       gameTitle={GAME.title}
+      commodity={GAME.commodity}
       sku={GAME.sku}
       categoryLabel={GAME.categoryLabel}
       winDetail={GAME.winDetail}
       loseDetail={GAME.loseDetail}
       baseSpawnIntervalMs={750}
-      instructions="Rice grain clusters stream down three lanes toward the pack line. Wipe out the talc-coated clusters — the ones with a bright white glow — before they cross. Leave the genuine cream-colored grain alone."
+      instructions="Wipe out the bright, talc-coated grain clusters before they cross the line."
     >
       <TheWipeTestPlay />
     </GameShell>

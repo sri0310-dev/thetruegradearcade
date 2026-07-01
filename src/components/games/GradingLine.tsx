@@ -79,12 +79,13 @@ export default function GradingLine() {
     <GameShell
       gameId={GAME.id}
       gameTitle={GAME.title}
+      commodity={GAME.commodity}
       sku={GAME.sku}
       categoryLabel={GAME.categoryLabel}
       winDetail={GAME.winDetail}
       loseDetail={GAME.loseDetail}
       baseSpawnIntervalMs={750}
-      instructions="Cashews stream down three lanes. Tap stone, broken kernel, mold, and shell fragment before they cross the grade line. Leave the good kernels alone."
+      instructions="Tap the stone, mold, and shell fragment before they cross the grade line."
     >
       <GradingLinePlay />
     </GameShell>

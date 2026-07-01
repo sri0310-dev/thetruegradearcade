@@ -6,6 +6,8 @@ export interface GameCatalogEntry {
   id: string;
   slug: string;
   title: string;
+  /** Short, brand-forward commodity name — this is the headline; `title` is the game name shown beneath it in italics. */
+  commodity: string;
   sku: string;
   wave: Wave;
   /** Whether the cabinet is playable or shows as "Coming Soon". */
@@ -24,6 +26,7 @@ export interface GameCatalogEntry {
 export interface GameMode {
   id: string;
   label: string;
+  commodity: string;
   categoryLabel: string;
   winDetail: string;
   loseDetail: string;

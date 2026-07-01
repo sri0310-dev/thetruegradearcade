@@ -77,12 +77,13 @@ export default function GrassSeedSort() {
     <GameShell
       gameId={GAME.id}
       gameTitle={GAME.title}
+      commodity={GAME.commodity}
       sku={GAME.sku}
       categoryLabel={GAME.categoryLabel}
       winDetail={GAME.winDetail}
       loseDetail={GAME.loseDetail}
       baseSpawnIntervalMs={700}
-      instructions="Jeera streams down three lanes at speed. Tap the straighter, flatter, duller grass-seed impostors before they cross the sort line. Leave the curved, ridged real cumin alone."
+      instructions="Tap the straighter, duller grass-seed impostors before they cross the line."
     >
       <GrassSeedSortPlay />
     </GameShell>
